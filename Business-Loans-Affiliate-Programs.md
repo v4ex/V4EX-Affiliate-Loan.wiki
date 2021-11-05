@@ -1,3 +1,7 @@
+# G
+* https://www.gokapital.com/register-now/
+
+
 # N
 * https://www.nationalbusinesscapital.com/referral-partner/
 
